@@ -9,7 +9,7 @@
     "dev:admin": "cms-build-admin && cms-serve-admin"
   },
   "dependencies": {
-    "astro": "7.4.7",
+    "astro": "7.5.2",
     "static-site-cms": "file:../.."
   },
   "devDependencies": {
